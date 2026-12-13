@@ -33,14 +33,21 @@
       back: 'Артқа',
       pathsTitle: function (s) { return 'Қарағандыдағы жолдар: ' + s; },
       testBadge: 'Тестілік дерек',
-      testNote: 'Бұл ұйымдар — демонстрацияға арналған тестілік деректер. Пилотта нақты ұйымдармен ауыстырылады.',
-      range: 'Жалақы ауқымы',
-      talk: '15 минут сөйлесуге жазылу',
-      actionTitle: 'Маманмен сөйлесуге жазылу',
-      actionText: 'Хабарлама дайын. Ол жоба үйлестірушісіне барады, ол сізді Қарағандыдағы маманмен байланыстырады. Хабарламада жеке деректер жоқ.',
-      copyOpen: 'Көшіру және Telegram-ды ашу',
-      copied: 'Хабарлама көшірілді. Telegram-да чатқа қойып, жіберіңіз.',
-      copyFail: 'Көшіру мүмкін болмады: хабарламаны белгілеп, қолмен көшіріңіз.',
+      testNote: 'Бұл жолдар — демонстрациялық мысал. Ұйымдар расталған бос орын да, жұмыс ұсынысы да емес: атауында «(тест)» тұр. Жалақы ауқымы да мысал үшін берілген.',
+      actionDemo: 'Хабарламадағы ұйым демонстрациялық, атауында «(тест)» бар. Бұл бос орынға жауап та, жұмысқа шақыру да емес.',
+      focus: 'Бағыт',
+      steps: 'Лауазымдар',
+      ahead: 'Қайда өсу',
+      range: 'Демонстрациялық жалақы ауқымы',
+      talk: 'Хабарлама дайындау',
+      actionTitle: 'Telegram-ға хабарлама',
+      actionText: 'Төмендегі мәтін дайын, бірақ әлі жіберілмеген. Жеке дерек жоқ. Батырма оны көшіріп, үйлестірушінің чатын ашады. Telegram-да мәтінді қойып, жіберуді өзіңіз басасыз.',
+      actionLimit: 'Бұл байланыс сұрауы, расталған жазылу емес. Маман жауап беретініне және кеңес өтетініне кепілдік жоқ.',
+      copyOpen: 'Telegram-да жалғастыру',
+      copied: 'Хабарлама көшірілді, Telegram ашылды. Мәтінді чатқа қойып жіберіңіз. Жібермейінше сұрау кетпейді.',
+      copiedClosed: 'Хабарлама көшірілді. Браузер Telegram-ды ашпады: оны өзіңіз ашып, мәтінді чатқа қойып жіберіңіз.',
+      copyFail: 'Көшіру болмады, Telegram ашылды. Жоғарыдағы мәтінді белгілеп көшіріңіз де, чатқа өзіңіз жіберіңіз.',
+      copyFailClosed: 'Көшіру болмады, браузер Telegram-ды да ашпады. Жоғарыдағы мәтінді белгілеп, үйлестірушінің чатына өзіңіз жіберіңіз.',
       again: 'Басқа салаға қайта есептеу',
       sum: ' ₸'
     },
@@ -72,20 +79,27 @@
       back: 'Назад',
       pathsTitle: function (s) { return 'Пути в Караганде: ' + s; },
       testBadge: 'Тестовые данные',
-      testNote: 'Эти организации — тестовые данные для демонстрации. В пилоте заменяются реальными.',
-      range: 'Вилка зарплаты',
-      talk: 'Записаться на разговор 15 минут',
-      actionTitle: 'Запись на разговор со специалистом',
-      actionText: 'Сообщение готово. Оно уходит координатору проекта, который свяжет вас со специалистом в Караганде. В сообщении нет личных данных.',
-      copyOpen: 'Скопировать и открыть Telegram',
-      copied: 'Сообщение скопировано. Вставьте его в чат Telegram и отправьте.',
-      copyFail: 'Не удалось скопировать: выделите сообщение и скопируйте вручную.',
+      testNote: 'Эти пути — демонстрационные примеры. Организации не являются подтверждёнными вакансиями или предложениями о работе: в названии стоит «(тест)». Вилка зарплаты тоже приведена для примера.',
+      actionDemo: 'Организация в сообщении демонстрационная, в названии стоит «(тест)». Это не отклик на вакансию и не предложение о работе.',
+      focus: 'Направление',
+      steps: 'Должности',
+      ahead: 'Куда расти',
+      range: 'Демонстрационная вилка',
+      talk: 'Подготовить сообщение',
+      actionTitle: 'Сообщение в Telegram',
+      actionText: 'Текст ниже уже составлен, но ещё не отправлен. Личных данных в нём нет. Кнопка копирует его и открывает чат координатора. В чате вставьте сообщение и отправьте его сами.',
+      actionLimit: 'Это запрос на связь, а не подтверждённая запись. Ответ специалиста и консультация не гарантируются.',
+      copyOpen: 'Продолжить в Telegram',
+      copied: 'Сообщение скопировано, Telegram открыт. Вставьте текст в чат и отправьте. Пока вы не отправили, запрос не ушёл.',
+      copiedClosed: 'Сообщение скопировано. Браузер не открыл Telegram: откройте его сами, вставьте текст в чат и отправьте.',
+      copyFail: 'Скопировать не удалось, Telegram открыт. Выделите текст выше, скопируйте и отправьте его в чат сами.',
+      copyFailClosed: 'Скопировать не удалось, и браузер не открыл Telegram. Выделите текст выше и отправьте его в чат координатора сами.',
       again: 'Посчитать для другой сферы',
       sum: ' ₸'
     }
   };
 
-  var state = { lang: 'kk', screen: 'start', sphere: null, homeHousing: 'own', cityHousing: 'rent', opp: null };
+  var state = { lang: 'kk', screen: 'start', sphere: null, homeHousing: 'own', cityHousing: 'rent', opp: null, copyState: null };
   try { var saved = localStorage.getItem('meken-lang'); if (saved === 'ru' || saved === 'kk') state.lang = saved; } catch (e) {}
 
   function t(key) { return T[state.lang][key]; }
@@ -101,7 +115,12 @@
     render();
   }
 
-  function go(screen) { state.screen = screen; render(); window.scrollTo(0, 0); }
+  function go(screen) {
+    if (screen !== 'action') state.copyState = null;
+    state.screen = screen;
+    render();
+    window.scrollTo(0, 0);
+  }
 
   function progress(n) {
     var bars = document.querySelectorAll('.steps span');
@@ -165,14 +184,19 @@
       progress(3);
       var sector = S.sectors.filter(function (s) { return s.id === state.sphere; })[0];
       var list = C.opportunitiesFor(OPPS, state.sphere);
+      function bit(label, value) {
+        if (!value) return '';
+        return '<p><span class="k">' + label + ':</span> ' + esc(name(value)) + '</p>';
+      }
       var cards = list.map(function (o, i) {
         return '<div class="card path"><span class="badge">' + t('testBadge') + '</span>' +
           '<h3>' + esc(name(o.role)) + '</h3><p class="muted">' + esc(name(o.org)) + '</p>' +
+          bit(t('focus'), o.focus) + bit(t('steps'), o.steps) + bit(t('ahead'), o.ahead) +
           '<p>' + t('range') + ': ' + money(o.from) + ' – ' + money(o.to) + '</p>' +
           '<button class="btn" data-opp="' + i + '">' + t('talk') + '</button></div>';
       }).join('');
       return '<h2>' + t('pathsTitle')(esc(name(sector))) + '</h2>' +
-        '<p class="note">' + t('testNote') + '</p>' + cards +
+        '<p class="note warn">' + t('testNote') + '</p>' + cards +
         '<button class="btn secondary" data-go="result">' + t('back') + '</button>';
     },
 
@@ -180,10 +204,13 @@
       progress(4);
       var sector = S.sectors.filter(function (s) { return s.id === state.sphere; })[0];
       var msg = C.buildMessage(state.lang, name(S.home), name(sector), state.opp);
+      var statusText = state.copyState ? t(state.copyState) : '';
       return '<h2>' + t('actionTitle') + '</h2><p>' + t('actionText') + '</p>' +
         '<div class="msg" id="msg">' + esc(msg) + '</div>' +
-        '<p id="copyStatus" class="muted" role="status"></p>' +
+        '<p class="note warn">' + t('actionDemo') + '</p>' +
+        '<p class="note warn">' + t('actionLimit') + '</p>' +
         '<button class="btn" id="copyOpen">' + t('copyOpen') + '</button>' +
+        '<p id="copyStatus" class="status" role="status"' + (statusText ? '' : ' hidden') + '>' + esc(statusText) + '</p>' +
         '<button class="btn secondary" data-go="paths">' + t('back') + '</button>' +
         '<button class="btn secondary" data-go="profile">' + t('again') + '</button>' +
         '<p class="note" style="margin-top:16px">' + t('neutral') + '</p>';
@@ -198,15 +225,21 @@
     app.innerHTML = screens[state.screen]();
   }
 
-  function copyText(text) {
-    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
-    return new Promise(function (resolve, reject) {
-      var ta = document.createElement('textarea');
-      ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
-      document.body.appendChild(ta); ta.select();
-      try { document.execCommand('copy') ? resolve() : reject(); } catch (e) { reject(e); }
-      document.body.removeChild(ta);
-    });
+  // Синхронно, внутри нажатия: иначе браузер запрещает и копирование, и новое окно.
+  function copyNow(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '0';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
   }
 
   document.addEventListener('click', function (e) {
@@ -215,15 +248,22 @@
     if (el.dataset.lang) return setLang(el.dataset.lang);
     if (el.dataset.go) return go(el.dataset.go);
     if (el.dataset.opp !== undefined) {
+      state.copyState = null;
       state.opp = C.opportunitiesFor(OPPS, state.sphere)[Number(el.dataset.opp)];
       return go('action');
     }
     if (el.id === 'copyOpen') {
       var status = document.getElementById('copyStatus');
-      copyText(document.getElementById('msg').textContent)
-        .then(function () { status.textContent = t('copied'); })
-        .catch(function () { status.textContent = t('copyFail'); })
-        .then(function () { window.open('https://t.me/' + CFG.curatorTelegram, '_blank', 'noopener'); });
+      var text = document.getElementById('msg').textContent;
+      var copied = copyNow(text);
+      var popup = window.open('https://t.me/' + CFG.curatorTelegram, '_blank', 'noopener');
+      function show(ok) {
+        state.copyState = ok ? (popup ? 'copied' : 'copiedClosed') : (popup ? 'copyFail' : 'copyFailClosed');
+        status.hidden = false;
+        status.textContent = t(state.copyState);
+      }
+      if (copied || !(navigator.clipboard && window.isSecureContext)) return show(copied);
+      navigator.clipboard.writeText(text).then(function () { show(true); }, function () { show(false); });
     }
   });
 
