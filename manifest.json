@@ -1,0 +1,9 @@
+{
+  "name": "Мекен · Қарағанды",
+  "short_name": "Мекен",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#0f5f5c",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
