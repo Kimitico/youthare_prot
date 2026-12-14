@@ -21,9 +21,19 @@
     }
     if (!sector) throw new Error('unknown sphere: ' + sphereId);
 
+    // Точная зарплата из таблицы: home — Караганда, city — Астана.
+    // Ноль, отрицательное и нечисло отбрасываем и считаем по формуле.
+    function salaryFor(exactValue, regionAvg) {
+      if (typeof exactValue === 'number' && exactValue > 0 && exactValue !== Infinity && exactValue === exactValue) {
+        return exactValue;
+      }
+      return estimateSalary(sector.national, regionAvg, stats.nationalAvg);
+    }
+
     var homeId = stats.home.id, cityId = stats.city.id;
-    var home = { salary: estimateSalary(sector.national, stats.regionAvg[homeId], stats.nationalAvg) };
-    var city = { salary: estimateSalary(sector.national, stats.regionAvg[cityId], stats.nationalAvg) };
+    var exact = sector.exactSalary || {};
+    var home = { salary: salaryFor(exact.home, stats.regionAvg[homeId]) };
+    var city = { salary: salaryFor(exact.city, stats.regionAvg[cityId]) };
     home.rent = homeHousing === 'rent' ? stats.rent1room[homeId] : 0;
     city.rent = cityHousing === 'rent' ? stats.rent1room[cityId] : 0;
     home.left = home.salary - home.rent;
